@@ -1,0 +1,50 @@
+{
+  "robotWidth": 0.889,
+  "robotLength": 0.889,
+  "holonomicMode": true,
+  "pathFolders": [
+    "Testing Paths"
+  ],
+  "autoFolders": [
+    "Knock Autos",
+    "Non-Official (Test)",
+    "PID"
+  ],
+  "defaultMaxVel": 6.0,
+  "defaultMaxAccel": 6.0,
+  "defaultMaxAngVel": 540.0,
+  "defaultMaxAngAccel": 720.0,
+  "defaultNominalVoltage": 12.0,
+  "robotMass": 55.0,
+  "robotMOI": 7.0,
+  "robotTrackwidth": 0.604,
+  "driveWheelRadius": 0.0508,
+  "driveGearing": 6.75,
+  "maxDriveSpeed": 4.5,
+  "driveMotorType": "NEO",
+  "driveCurrentLimit": 50.0,
+  "wheelCOF": 0.8,
+  "flModuleX": 0.311,
+  "flModuleY": 0.311,
+  "frModuleX": 0.311,
+  "frModuleY": -0.311,
+  "blModuleX": -0.311,
+  "blModuleY": 0.311,
+  "brModuleX": -0.311,
+  "brModuleY": -0.311,
+  "bumperOffsetX": 0.0,
+  "bumperOffsetY": 0.0,
+  "robotFeatures": [
+    "{\"name\":\"H Right\",\"type\":\"line\",\"data\":{\"start\":{\"x\":0.08,\"y\":-0.025},\"end\":{\"x\":-0.2,\"y\":-0.025},\"strokeWidth\":0.03}}",
+    "{\"name\":\"H Left\",\"type\":\"line\",\"data\":{\"start\":{\"x\":0.08,\"y\":0.03},\"end\":{\"x\":-0.1,\"y\":0.03},\"strokeWidth\":0.03}}",
+    "{\"name\":\"H horizontal\",\"type\":\"line\",\"data\":{\"start\":{\"x\":0.0,\"y\":0.1},\"end\":{\"x\":0.0,\"y\":-0.1},\"strokeWidth\":0.03}}",
+    "{\"name\":\"P Vertical\",\"type\":\"line\",\"data\":{\"start\":{\"x\":0.015,\"y\":-0.1},\"end\":{\"x\":-0.1,\"y\":-0.1},\"strokeWidth\":0.03}}",
+    "{\"name\":\"P Horizontal\",\"type\":\"line\",\"data\":{\"start\":{\"x\":-0.085,\"y\":-0.025},\"end\":{\"x\":-0.085,\"y\":-0.1},\"strokeWidth\":0.03}}",
+    "{\"name\":\"S Diagonal\",\"type\":\"line\",\"data\":{\"start\":{\"x\":0.07,\"y\":0.026},\"end\":{\"x\":0.1,\"y\":0.085},\"strokeWidth\":0.03}}",
+    "{\"name\":\"S LeftTop Vertical\",\"type\":\"line\",\"data\":{\"start\":{\"x\":0.09,\"y\":0.085},\"end\":{\"x\":0.14,\"y\":0.085},\"strokeWidth\":0.03}}",
+    "{\"name\":\"S Top Horizontal\",\"type\":\"line\",\"data\":{\"start\":{\"x\":0.15,\"y\":0.1},\"end\":{\"x\":0.15,\"y\":0.025},\"strokeWidth\":0.03}}",
+    "{\"name\":\"S LeftBottom Vertical\",\"type\":\"line\",\"data\":{\"start\":{\"x\":-0.015,\"y\":0.085},\"end\":{\"x\":0.04,\"y\":0.085},\"strokeWidth\":0.03}}",
+    "{\"name\":\"Line\",\"type\":\"line\",\"data\":{\"start\":{\"x\":0.163,\"y\":0.025},\"end\":{\"x\":0.1,\"y\":0.025},\"strokeWidth\":0.03}}",
+    "{\"name\":\"Rectangle\",\"type\":\"rounded_rect\",\"data\":{\"center\":{\"x\":0.0,\"y\":0.0},\"size\":{\"width\":0.36,\"length\":0.46},\"borderRadius\":0.05,\"strokeWidth\":0.02,\"filled\":false}}"
+  ]
+}

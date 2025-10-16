@@ -1,0 +1,67 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.164754098360655,
+        "y": 4.180840163934427
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.481454918032787,
+        "y": 3.197848360655738
+      },
+      "isLocked": false,
+      "linkedName": "coral 3"
+    },
+    {
+      "anchor": {
+        "x": 1.174795081967213,
+        "y": 7.03391393442623
+      },
+      "prevControl": {
+        "x": 1.9659836065573773,
+        "y": 7.165778688524589
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Coral End 4"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "setElevatorL1",
+      "waypointRelativePos": 0.2754895340985806,
+      "endWaypointRelativePos": null,
+      "command": null
+    },
+    {
+      "name": "entryCoral",
+      "waypointRelativePos": 1.0,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 6.0,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -53.13010235415604
+  },
+  "reversed": false,
+  "folder": "Testing Paths",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "useDefaultConstraints": true
+}

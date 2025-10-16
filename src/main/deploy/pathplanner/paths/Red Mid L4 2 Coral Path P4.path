@@ -1,0 +1,67 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 16.302,
+        "y": 0.8659999999999991
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 15.966736579633682,
+        "y": 1.1935120988141903
+      },
+      "isLocked": false,
+      "linkedName": "Red L4 2 Coral P3"
+    },
+    {
+      "anchor": {
+        "x": 13.815750000000001,
+        "y": 3.0597499999999993
+      },
+      "prevControl": {
+        "x": 14.311847195913963,
+        "y": 2.6119535530634073
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Red L4 2 Coral P4"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Stop Entry",
+      "waypointRelativePos": 0,
+      "endWaypointRelativePos": null,
+      "command": null
+    },
+    {
+      "name": "Practice Shot L4",
+      "waypointRelativePos": 1.0,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 6.0,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 122.46999999999998
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 122.47119229084836
+  },
+  "useDefaultConstraints": true
+}

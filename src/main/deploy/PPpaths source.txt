@@ -1,0 +1,2 @@
+Paths are taken from for learning purpose:
+https://github.com/Spectrum3847/2025-Spectrum/tree/main/src/main/deploy

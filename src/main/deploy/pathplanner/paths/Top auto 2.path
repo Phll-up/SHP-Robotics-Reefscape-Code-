@@ -1,0 +1,61 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 5.3105532786885234,
+        "y": 5.067930327868853
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 6.3105532786885234,
+        "y": 5.067930327868853
+      },
+      "isLocked": false,
+      "linkedName": "Top End Auto"
+    },
+    {
+      "anchor": {
+        "x": 1.1987704918032787,
+        "y": 7.08186475409836
+      },
+      "prevControl": {
+        "x": 0.19877049180327866,
+        "y": 7.08186475409836
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "setElevatorL1",
+      "waypointRelativePos": 0.21877110060769614,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 6.0,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -55.17551084304322
+  },
+  "reversed": false,
+  "folder": "Testing Paths",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -119.89890183861453
+  },
+  "useDefaultConstraints": true
+}

@@ -1,0 +1,67 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 5.77,
+        "y": 4.015
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 6.02,
+        "y": 4.015
+      },
+      "isLocked": false,
+      "linkedName": "Blue Mid 1 Coral Path"
+    },
+    {
+      "anchor": {
+        "x": 6.0,
+        "y": 3.881
+      },
+      "prevControl": {
+        "x": 5.75,
+        "y": 3.881
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Blue Assist P1"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Stop Shooter",
+      "waypointRelativePos": 0,
+      "endWaypointRelativePos": null,
+      "command": null
+    },
+    {
+      "name": "setElevatorL1",
+      "waypointRelativePos": 0.4982630272952852,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 6.0,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "useDefaultConstraints": true
+}

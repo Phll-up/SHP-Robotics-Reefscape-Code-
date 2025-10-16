@@ -1,0 +1,67 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 4.914,
+        "y": 2.972
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 4.475249999999999,
+        "y": 2.1140000000000003
+      },
+      "isLocked": false,
+      "linkedName": "ShootTestEnd"
+    },
+    {
+      "anchor": {
+        "x": 1.5943647540983608,
+        "y": 0.7044057377049193
+      },
+      "prevControl": {
+        "x": 2.5943647540983585,
+        "y": 0.7044057377049193
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "ShootTestEnd 2"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "setElevatorL1",
+      "waypointRelativePos": 0.14987593052108944,
+      "endWaypointRelativePos": null,
+      "command": null
+    },
+    {
+      "name": "Entry Coral",
+      "waypointRelativePos": 1.0,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 6.0,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 52.52382043863862
+  },
+  "reversed": false,
+  "folder": "Testing Paths",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -119.358
+  },
+  "useDefaultConstraints": true
+}

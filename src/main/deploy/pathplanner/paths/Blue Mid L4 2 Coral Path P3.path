@@ -1,0 +1,61 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.4624999999999997,
+        "y": 7.1777663934426235
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.7189960565018643,
+        "y": 7.030512396445256
+      },
+      "isLocked": false,
+      "linkedName": "Blue Mid L4 2 Coral Strafe P2"
+    },
+    {
+      "anchor": {
+        "x": 3.800102459016393,
+        "y": 4.924077868852459
+      },
+      "prevControl": {
+        "x": 3.6180540353332216,
+        "y": 5.095420716483962
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [
+    {
+      "name": "Practice Shot L4",
+      "waypointRelativePos": 1.0,
+      "endWaypointRelativePos": null,
+      "command": null
+    }
+  ],
+  "globalConstraints": {
+    "maxVelocity": 6.0,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -61.19
+  },
+  "reversed": false,
+  "folder": null,
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -61.18920625702686
+  },
+  "useDefaultConstraints": true
+}

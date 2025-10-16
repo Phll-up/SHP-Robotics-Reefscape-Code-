@@ -1,0 +1,19 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Copy of PID Red Mid 1 Coral Knock P1 Path"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "PID",
+  "choreoAuto": false
+}

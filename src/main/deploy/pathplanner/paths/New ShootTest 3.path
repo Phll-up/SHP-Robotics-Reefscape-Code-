@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.5943647540983608,
+        "y": 0.7044057377049193
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.5943647540983603,
+        "y": 0.7044057377049198
+      },
+      "isLocked": false,
+      "linkedName": "ShootTestEnd 2"
+    },
+    {
+      "anchor": {
+        "x": 1.453,
+        "y": 0.768
+      },
+      "prevControl": {
+        "x": 0.4530000000000003,
+        "y": 0.7679999999999999
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 6.0,
+    "maxAcceleration": 6.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 0.0
+  },
+  "reversed": false,
+  "folder": "Testing Paths",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 52.52382043863862
+  },
+  "useDefaultConstraints": true
+}
